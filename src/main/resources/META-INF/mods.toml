@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="blackfreezer"
+version="1.3.0"
+displayName="Black Freezer"
+authors="NiferX"
+description='''Addon DragonMineZ pour la race Freezer (Frost Demon). Ajoute Golden Freezer, Golden Cooler, Black Freezer et Black Cooler.'''
+
+[[dependencies.blackfreezer]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.blackfreezer]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.blackfreezer]]
+modId="dragonminez"
+mandatory=true
+versionRange="[2.2.1,3.0.0)"
+ordering="BEFORE"
+side="BOTH"
